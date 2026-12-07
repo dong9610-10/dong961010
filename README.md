@@ -38,6 +38,13 @@
 
 | 날짜 | 학습 주제 |
 |:---|:---|
+| [2026-12-07](learning/nvidia-ai-training/2026/12/2026-12-07.md) | Harness Engineering, 초기화·독립 평가·피드백 루프·상태 관리 |
+| [2026-12-06](learning/nvidia-ai-training/2026/12/2026-12-06.md) | RAG 검색 품질 개선 복습 |
+| [2026-12-05](learning/nvidia-ai-training/2026/12/2026-12-05.md) | 멀티모달 AI 복습 |
+| [2026-12-04](learning/nvidia-ai-training/2026/12/2026-12-04.md) | AI SHIFT 주식시장 시뮬레이션 봇 개발 및 분기 오류 대응 |
+| [2026-12-03](learning/nvidia-ai-training/2026/12/2026-12-03.md) | Spec Driven Development, Block Breaker 설계 |
+| [2026-12-02](learning/nvidia-ai-training/2026/12/2026-12-02.md) | Context Engineering, CLAUDE.md, Subagents, Skills, MCP |
+| [2026-12-01](learning/nvidia-ai-training/2026/12/2026-12-01.md) | AI Agent, Claude Code, Agentic Loop, OpenAI API 복습 |
 | [2026-11-30](learning/nvidia-ai-training/2026/11/2026-11-30.md) | Loop 팀 프로젝트 최종 발표자료, 12단계 협업 설계 및 법령 데이터 담당 작업 |
 | [2026-11-27](learning/nvidia-ai-training/2026/11/2026-11-27.md) | Loop 광고 협업, 법령 데이터 구축 및 RAG 검수 설계 |
 | [2026-11-25](learning/nvidia-ai-training/2026/11/2026-11-25.md) | MCP 및 다중 문서 RAG 챗봇, 벡터 검색과 Hybrid Search |
@@ -57,7 +64,8 @@
 | RAG 및 문서 검색 | Embedding, ChromaDB, LangChain, Kiwi, BM25, Hybrid Search (실습) |
 | AI 광고 검수 | 법령 분류, 근거 검색, 문맥 기반 위험 분류 및 평가 설계 |
 | 외부 도구 연동 | Function Calling, HTTP Requests, FastMCP, Remote MCP (학습 중) |
-| AI 개발 도구 | ChatGPT, Codex를 활용한 기획 및 코드 구현 |
+| AI 개발 도구 | ChatGPT, Codex, Claude Code; Context Engineering, SDD, Harness Engineering (학습) |
+| 시뮬레이션 자동화 | Node.js, 브라우저 연결, 분기 상태 감지 및 시간 제한 대응 (개발·검증 중) |
 
 [Python 및 AI 실습 목록](learning/python-ai-learning-lab/README.md) · [멀티모달 개념](learning/nvidia-ai-training/topics/multimodal-vision.md) · [이미지 생성](learning/nvidia-ai-training/topics/image-generation.md) · [음성 처리](learning/nvidia-ai-training/topics/speech-audio.md)
 
