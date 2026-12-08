@@ -38,7 +38,8 @@
 
 | 날짜 | 학습 주제 |
 |:---|:---|
-| [2026-12-07](learning/nvidia-ai-training/2026/12/2026-12-07.md) | Harness Engineering, 초기화·독립 평가·피드백 루프·상태 관리 |
+| [2026-12-08](learning/nvidia-ai-training/2026/12/2026-12-08.md) | AI SHIFT Card Factory 학습 및 Mars Rover Harness Engineering 실습 계속 |
+| [2026-12-07](learning/nvidia-ai-training/2026/12/2026-12-07.md) | Harness Engineering, Mars Rover 개발 지침 및 5개 에이전트, Spec 설계 |
 | [2026-12-06](learning/nvidia-ai-training/2026/12/2026-12-06.md) | RAG 검색 품질 개선 복습 |
 | [2026-12-05](learning/nvidia-ai-training/2026/12/2026-12-05.md) | 멀티모달 AI 복습 |
 | [2026-12-04](learning/nvidia-ai-training/2026/12/2026-12-04.md) | AI SHIFT 주식시장 시뮬레이션 봇 개발 및 분기 오류 대응 |
