@@ -32,6 +32,12 @@
 - [프로젝트 상세 설명](projects/ai-glasses-exam-game/README.md)
 - [웹게임 실행](https://ai-glasses-exam-room.sage-crab-8888.chatgpt.site/) (기존 공개 주소, 현재 접속 가능 여부 미확인)
 
+### 나만의 음반 매장 (서비스명 미정)
+
+플레이리스트 기반으로 개인화된 음반 매장을 구성하고 음악을 발견하는 서비스. 인터랙티브 매장, AI 점원, 추천 진열대, 음반 매장 거리까지 기획했다. Claude Code와 Codex를 활용하는 Harness Engineering 프로젝트 예정(기획 초안, 미구현).
+
+- [프로젝트 기획 및 개발 문서](projects/personal-record-shop/README.md)
+
 ## 02. NVIDIA AI 교육 기록
 
 수업에서 학습한 핵심 개념, 실습 구조, 실제 실행 결과와 오류 해결 과정을 날짜별로 정리합니다.
