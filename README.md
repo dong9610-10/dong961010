@@ -44,6 +44,7 @@
 
 | 날짜 | 학습 주제 |
 |:---|:---|
+| [2026-12-09](learning/nvidia-ai-training/2026/12/2026-12-09.md) | NARU 과정 제출 문서 및 베타 개발 1단계 |
 | [2026-12-08](learning/nvidia-ai-training/2026/12/2026-12-08.md) | AI SHIFT Card Factory 학습 및 Mars Rover Harness Engineering 실습 계속 |
 | [2026-12-07](learning/nvidia-ai-training/2026/12/2026-12-07.md) | Harness Engineering, Mars Rover 개발 지침 및 5개 에이전트, Spec 설계 |
 | [2026-12-06](learning/nvidia-ai-training/2026/12/2026-12-06.md) | RAG 검색 품질 개선 복습 |
